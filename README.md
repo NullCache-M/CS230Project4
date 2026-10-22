@@ -41,16 +41,16 @@ Fairness is another core value. Null Cache will not treat the use of a VPN, Grap
 2. Are customers treated fairly, including those who use VPNs, GrapheneOS, or other privacy tools?
 3. Does each decision give users more control, or does it create unnecessary restrictions?
 
-# 1.C. Strategy, Ethical Impacts, and Ethical Safeguards
-# 1.C.1 OKR One: Usability and Fair Access
+## 1.C. Strategy, Ethical Impacts, and Ethical Safeguards
+## 1.C.1 OKR One: Usability and Fair Access
 
-1. Company Summary
+#1. Company Summary
 
 Null Cache is a privacy-focused electronic payment service for people buying digital products and services. It aims to limit the personal information merchants receive while still processing payments, protecting accounts, and meeting legal requirements. A partner bank or payment processor may need to verify customers’ identities and retain certain financial records. Merchants receive the information needed to confirm a purchase or handle a refund.
 
 For this OKR, Null Cache’s payment service and usability evaluations run through a U.S.-hosted system. The payment processor handles identity verification and required financial records. Null Cache stores the payment and service information it needs to operate the account. Customers’ optional demographic answers are stored separately from payment accounts and used only to assess whether the service works for different groups.
 
-2. Customer-Related OKR
+#2. Customer-Related OKR
 
 Objective: Null Cache will make private online payments understandable and usable for customers with different backgrounds, devices, and levels of technical experience.
 
@@ -62,7 +62,7 @@ Each participant will attempt the same three tasks: adding funds, paying a parti
 
 The main success measure is the percentage of participants who complete all three tasks independently. Null Cache will also compare task completion rates for each demographic group with at least 30 participants. If a group has fewer than 30 participants, the company will report the result as inconclusive. If any group meeting the minimum sample size has a completion rate below 75%, Null Cache will investigate the problem, make changes, and run another evaluation before claiming that it met the fairness target.
 
-4. Ethical Impact and Stakeholder Risks
+#4. Ethical Impact and Stakeholder Risks
 
 A payment service can be difficult to use even when it protects customer data. Confusing instructions, inaccessible screens, or technical problems could prevent customers from using their money. The service might also work well for most customers while failing more often for people using privacy tools or for customers with less technical experience. Looking only at the overall success rate could hide those problems.
 
@@ -78,7 +78,7 @@ The OKR calls for voluntary demographic information so Null Cache can check for 
 
 The Riley v. California case can support the ethical point that digital information may reveal a great deal about a person. It concerned police searches of cell phones, not payment services, so it should be used as an ethical comparison rather than as a rule about what Null Cache must disclose [3].
 
-5. Ethical Safeguards
+#5. Ethical Safeguards
 
 Null Cache will make demographic questions optional and will not require customers to answer them to use the service. It will store the answers separately from payment accounts, limit employee access, and use them only for fairness analysis. The company will provide clear task instructions and test the service on different devices and with accessibility tools. Participants can stop an evaluation at any time without losing access to their account or funds.
 
