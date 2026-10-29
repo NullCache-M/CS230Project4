@@ -1,20 +1,20 @@
-##1.A. Company Name: 
+## 1.A. Company Name: 
 
 **AliasMail**
 
-##1.B.1 Goals
+## 1.B.1 Goals
 
 AliasMail’s goal is to make it easier for people to share an email address online without giving out their main one. Customers can create different aliases for different accounts, receive messages through them, and turn them off when they no longer need them.
 
 The company wants the service to be simple to use on phones and computers. It also aims to help customers reduce unwanted emails and manage which companies can contact them. As AliasMail grows, it hopes to support more email services and make its privacy settings easy to understand.
 
-##1.B.2 Idea Origination
+## 1.B.2 Idea Origination
 
 The idea for AliasMail came from the number of websites and businesses that ask customers to provide an email address. People may want to sign up for a service or make a purchase without sharing the email address they use for personal messages. They may also receive unwanted emails or worry about their address being shared or exposed in a data breach.
 
 AliasMail offers a way to use a different address for each account while still receiving messages in one inbox. If an alias starts receiving unwanted messages, the customer can turn it off without changing their main email address.
 
-##1.B.3 Purpose/Values/Mission
+## 1.B.3 Purpose/Values/Mission
 
 AliasMail’s purpose is to give people more control over which email address they share. Its mission is to make alternate email addresses easy to create, use, and turn off.
 
@@ -22,15 +22,15 @@ The company values privacy, security, and clear communication. AliasMail will ex
 
 AliasMail also values customer control. Customers should be able to manage their aliases and stop forwarding messages through an alias they no longer want to use. The service will explain its limits: an alias can hide a customer’s main email address from the recipient, but it does not make the customer anonymous or prevent all email tracking.
 
-##1.B.4 Key Questions
+## 1.B.4 Key Questions
 
 1. Can AliasMail keep customers’ main email addresses private while reliably delivering their messages?
 2. What information does AliasMail need to deliver email and prevent abuse, and how long should it keep that information?
 3. Can customers easily manage or turn off aliases when they no longer want a company to contact them?
 
-##1.C.1 – OKR 1
+## 1.C.1 – OKR 1
 
-#1. Objective and Key Result
+# 1. Objective and Key Result
 
 Objective: Help customers use alternate email addresses to share less personal information and control which services can contact them.
 
@@ -38,7 +38,7 @@ Key Result: By the end of the first year after launch, AliasMail will have 1,000
 
 Customers will have different ages, incomes, backgrounds, devices, and levels of technical experience. Websites and businesses receive the aliases. Messages pass through AliasMail and then the customer’s email provider. AliasMail employees and owners maintain the service; email providers deliver messages and help limit spam. Regulators and the public have an interest in how AliasMail protects customer information. Customers want privacy and control, while websites need working addresses for confirmations, receipts, and support.
 
-#2. Metrics and Experiments
+# 2. Metrics and Experiments
 
 AliasMail will count a customer as monthly active if they receive, reply to, or turn off an alias that month. It will review this number monthly.
 
@@ -46,7 +46,7 @@ For the usability evaluation, 100 customers will use test accounts to create an 
 
 To test for address exposure, AliasMail will send test messages through aliases and check what appears in the receiving inbox. It will test forwarding, replies, and deactivation before launch and after major updates. During the first year, it will also review customer reports and service logs for confirmed cases where an AliasMail error exposed a real address. The target is zero.
 
-#3. Ethical Impact and Stakeholder Risks
+# 3. Ethical Impact and Stakeholder Risks
 
 The main ethical risk is that AliasMail may fail to hide a customer’s real address. A software error, account break-in, or improper employee access could expose the connection between an alias and a real address. AliasMail also processes messages to forward them. Customers should know this and should not be led to believe the service makes them anonymous or that nobody involved in delivery can access message information.
 
@@ -86,15 +86,15 @@ Mid
 
 Customers face mid financial risk if losing messages affects accounts or purchases, high privacy risk from exposure of their address or messages, mid conflict risk between privacy and websites’ contact needs, and mid rights risk if promised controls fail. Websites face low financial risk, low privacy risk because they receive an alias, mid conflict risk over contact needs, and low rights risk. AliasMail employees and owners face high financial and privacy risks from breaches or mishandling, high conflict risk between business goals and privacy promises, and mid rights risk if customers are not given promised controls. Email providers face mid financial, privacy, and conflict risks from forwarding problems or abuse, and low rights risk. Regulators and the public face low direct financial risk, mid privacy risk if data is exposed, mid conflict risk in balancing privacy and abuse prevention, and mid rights risk if customers are misled.
 
-#4. Ethical Safeguards
+# 4. Ethical Safeguards
 
 AliasMail will limit access to the connection between aliases and real addresses. Employees will access it only when needed for support or maintenance. The company will set a deletion schedule for delivery records, explain that messages pass through its service, and test that turned-off aliases stop forwarding and replying.
 
 Employees who maintain the service, customer-support staff, an email-provider representative, and volunteer customers will review the controls. AliasMail will invite customers with different devices and experience levels to test them. The FTC’s Start with Security guide recommends limiting employee and contractor access, protecting stored information, and checking that privacy features work as advertised [2]. AliasMail will use those practices and track task completion, access outside approved roles, and confirmed address exposures. If a safeguard fails, the company will fix it and repeat the tests. www.ftc.gov
 
-##1.C.2 – OKR 2
+## 1.C.2 – OKR 2
 
-#1. Objective and Key Result
+# 1. Objective and Key Result
 
 Objective: Help customers manage unwanted messages without sharing their real email addresses. Customers should be able to identify which alias received a message, block a sender, or turn off an alias.
 
@@ -103,13 +103,13 @@ Key Result: By the end of the first year, at least 90% of 100 test customers wil
 Customers are the main stakeholders. They may have different ages, backgrounds, and levels of technical experience. AliasMail employees manage the service and may access account information when resolving problems. Email providers help deliver messages, while government agencies may have a role when legal requests involve customer information.
 
 
-#2. Metrics and Experiments
+# 2. Metrics and Experiments
 
 AliasMail will measure the percentage of customers who complete each task without help, the time needed to block a sender or turn off an alias, customer reports of fewer unwanted messages, and confirmed delivery errors. The goals are at least 90% task completion, less than two minutes to use a control, at least 80% reporting fewer unwanted messages, and zero delivery errors.
 
 AliasMail will test the controls with 100 customers using test accounts. Each customer will identify an alias, block a sender, and turn off an alias. The team will record whether each task is completed, how long it takes, and whether help is needed. One month later, customers who used a control will be asked whether they received fewer unwanted messages.
 
-#3. Ethical Impact and Stakeholder Risks
+# 3. Ethical Impact and Stakeholder Risks
 
 A routing error or unauthorized access could expose a customer’s real email address. In Riley v. California, the Supreme Court noted that digital devices can hold “vast quantities of personal information” [1]. Email accounts can also contain personal information, so AliasMail should limit what it collects and who can access it. The case concerned searches of cell phones; its connection to AliasMail is the broader privacy concern around personal information stored digitally.
 
@@ -145,7 +145,7 @@ Mid
 
 Customers have a high privacy risk because a routing or access error could expose their real address. Their other risks mainly involve missed messages or difficulty controlling their email. Employees may encounter customer addresses while resolving problems, and business goals could conflict with customers’ privacy preferences. Email providers process messages and account information, so their practices may affect customer privacy. Government agencies may request information through legal processes, which could raise privacy or rights concerns.
 
-#4. Ethical Safeguards
+# 4. Ethical Safeguards
 
 First, AliasMail should give customers a Block sender control beside each message. Blocking should apply only to that sender and alias, so customers can still receive other messages sent to their other aliases. The Federal Trade Commission advises people to use their email provider’s settings to block unwanted messages [3]. AliasMail can make that control available directly where customers manage each alias.
 
@@ -153,7 +153,7 @@ Second, customers should be able to review blocked senders, unblock someone, and
 
 AliasMail employees can test these controls with volunteer customers. The company can measure whether they work by tracking how long blocking takes, how often customers unblock a sender or restore a message, and whether customers report fewer unwanted messages through that alias.
 
-##2.A. Core Values
+## 2.A. Core Values
 
 AliasMail was created because of the concern that companies can benefit from collecting more personal data than people expect. That data may be used to personalize services, target advertising, and more recently feeding your data to improve their AI models. Many people rely on these free email providers/services and may feel they have little control over how their information is handled. AliasMail’s culture should reflect the belief that people deserve more choice and clearer explanations.
 
@@ -161,7 +161,7 @@ Privacy will guide how employees make decisions. AliasMail will not sell custome
 
 Honesty and customer control are also central values. AliasMail should clearly explain how forwarding works, what the service can and cannot protect, and how customers can manage or turn off aliases. Employees should listen to customer concerns, speak openly about problems, and avoid making promises the service cannot keep. These values should help make AliasMail a workplace where protecting customer trust matters as much as business growth.
 
-##2.B. Motivation
+## 2.B. Motivation
 
 AliasMail is motivated by the idea that people should be able to use online services without giving every company their main email address. We want customers to have a practical choice about which address they share and to be able to stop using an alias when they no longer want messages through it. The phrase “If it’s free, you’re the product” expresses a concern that people may pay for free services through the collection and use of their personal information. AliasMail wants to offer an alternative built around customer choice and clear limits on data use.
 
@@ -177,11 +177,11 @@ We fear a culture where collecting more information becomes the default because 
 
 AliasMail should avoid selling customer information, using it for targeted advertising, or using it to train AI systems. Employees should not be pressured to hide data practices, dismiss privacy concerns, or prioritize growth over customer trust. These motivations should create a culture that values meaningful privacy, customer choice, and honest communication.
 
-##2.C. Summary
+## 2.C. Summary
 
 If it’s free, you're the product!
 
-##3.A. Core Items
+## 3.A. Core Items
 
 1. Collect and use only necessary information. AliasMail will use customer information only to provide the service, deliver messages, prevent abuse, and protect accounts. The company will not sell customer information, use it for targeted advertising, or use it to train AI systems. Employees should question proposals that collect extra data simply because it might be useful for advertising, product development, or future AI features. This policy reflects AliasMail’s belief that people should not have to give up control of personal information just to use an email service.
 
@@ -189,7 +189,7 @@ If it’s free, you're the product!
 
 3. Give customers practical control. Customers should be able to create, manage, block messages through, and turn off aliases without unnecessary difficulty. AliasMail will consider how these controls work on phones and computers and how understandable they are to people with different levels of technical experience. Changes to the service should not make it harder for customers to manage unwanted messages. This policy should guide design decisions and testing, not just the wording on the website.
 
-3.B. Board -
+## 3.B. Board -
 
 I would choose people publicly identified as M3AAWG 68 leaders or speakers because their work connects to AliasMail’s email service and the problems it aims to address, including spam, phishing, scams, and online abuse. Two members bring experience with privacy, human rights, and trust and safety; the third adds deep email-industry experience. These are proposed members, not people who have agreed to serve.
 
@@ -201,9 +201,9 @@ Tom Bartel is Chair of the M3AAWG Board of Directors. He has more than 25 years 
 
 Kelly’s work involving privacy, data protection, and human rights, and Youngblood’s trust and safety experience, provide the board’s direct ethical perspectives. Bartel adds practical knowledge of the email systems AliasMail depends on. Together, they would help the company consider customer rights, abuse prevention, and the effects of its technical decisions.
 
-4 : YouTube Presentation
+## 4 : YouTube Presentation
 
-5 : References
+## 5 : References
 Supreme Court of the United States. 2014. Riley v. California, 573 U.S. 373. June 25, 2014. https://supreme.justia.com/cases/federal/us/573/373/
 Federal Trade Commission. n.d. Start with Security: A Guide for Business. https://www.ftc.gov/business-guidance/resources/start-security-guide-business
 Federal Trade Commission. “How To Get Less Spam in Your Email.” https://consumer.ftc.gov/node/78364
