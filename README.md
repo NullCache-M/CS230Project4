@@ -191,7 +191,7 @@ If it’s free, you're the product!
 
 ## 3.B. Board -
 
-I would choose people publicly identified as M3AAWG 68 leaders or speakers because their work connects to AliasMail’s email service and the problems it aims to address, including spam, phishing, scams, and online abuse. Two members bring experience with privacy, human rights, and trust and safety; the third adds deep email-industry experience. These are proposed members, not people who have agreed to serve.
+I would choose people publicly identified as M3AAWG 68 leaders or speakers because their work connects to AliasMail’s email service and the problems it aims to address, including spam, phishing, scams, and online abuse. Two members bring experience with privacy, human rights, and trust and safety; the third adds deep email-industry experience.
 
 Aisling Kelly is Head of the Cybercrime Division at the Council of Europe’s Directorate General of Human Rights and Rule of Law. She was announced as the M3AAWG 68 keynote speaker. Her keynote addresses cooperation between companies and law enforcement while respecting privacy, data protection, and human rights [4]. I would select her because AliasMail may need to consider requests involving customer information. Her experience could help the board balance abuse prevention and legal cooperation with customers’ privacy and rights.
 
