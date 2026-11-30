@@ -203,6 +203,8 @@ Kelly’s work involving privacy, data protection, and human rights, and Youngbl
 
 ## 4 : YouTube Presentation
 
+https://youtu.be/u3BXXO5F78Q
+
 ## 5 : References
 [1] Supreme Court of the United States. 2014. Riley v. California, 573 U.S. 373. June 25, 2014. https://supreme.justia.com/cases/federal/us/573/373/
 
